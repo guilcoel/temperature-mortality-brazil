@@ -1,0 +1,16 @@
+variable,type,unit,description
+cod_mun_6,character,-,6-digit IBGE municipality code
+data,date,YYYY-MM-DD,Date of observation
+ano,integer,year,Year
+mes,integer,month,Month (1-12)
+obitos_resp,integer,count,Daily respiratory deaths (ICD-10: J00-J99)
+temp_media,numeric,°C,Daily mean temperature
+temp_min,numeric,°C,Daily minimum temperature
+temp_max,numeric,°C,Daily maximum temperature
+umidade,numeric,%,Relative humidity
+precipitacao,numeric,mm,Daily precipitation
+populacao,integer,count,Annual population estimate
+doy,integer,day,Day of year (1-366)
+dow,factor,-,Day of week (0=Sunday)
+holiday,integer,0/1,National holiday indicator
+regiao,character,-,Brazilian macroregion
